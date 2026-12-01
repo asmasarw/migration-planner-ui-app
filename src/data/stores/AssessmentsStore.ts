@@ -284,7 +284,13 @@ export class AssessmentsStore
 
     return (
       deletedAssessment ??
-      createAssessmentModel({ id, name: "", snapshots: [] })
+      createAssessmentModel({
+        id,
+        name: "",
+        sourceType: "inventory",
+        createdAt: new Date(0),
+        snapshots: [],
+      })
     );
   }
 

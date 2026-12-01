@@ -1,10 +1,7 @@
 import type { Job } from "@openshift-migration-advisor/planner-sdk";
 
 import type { ExternalStore } from "../../../lib/mvvm/ExternalStore";
-import type {
-  CancelRVToolsJobResult,
-  JobsStoreState,
-} from "../JobsStore";
+import type { CancelRVToolsJobResult, JobsStoreState } from "../JobsStore";
 
 export interface IJobsStore extends ExternalStore<JobsStoreState> {
   /**
